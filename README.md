@@ -1,6 +1,6 @@
 # Digital Habits & Student Productivity: Regression Analysis
 
-This project investigates how digital habits,  specifically social media and 
+This project investigates how digital habits, specifically social media and 
 short-form video consumption impact student academic productivity. 
 Originally conducted as an EDA study in Excel for my Statistics class, this repository represents 
 a full rebuild in Python with extended statistical analysis.
@@ -8,7 +8,7 @@ a full rebuild in Python with extended statistical analysis.
 ## Dataset
 Source: Kaggle — Student Social Media & Brain Rot Dataset  
 Size: 500,000 rows, 48 columns  
-Link: [https://www.kaggle.com/datasets/nitikachandel95/student-social-media-impact-dataset ]
+Link: https://www.kaggle.com/datasets/nitikachandel95/student-social-media-impact-dataset
 
 The dataset was not uploaded to this repository due to file size. 
 Download it from the link above and place it in the project directory 
@@ -17,6 +17,7 @@ before running the notebook.
 ## Project Structure
 - `analysis.ipynb` — Main Jupyter notebook with full analysis
 - `EDA_poster.png` — Original Excel-based exploratory data analysis poster
+- `regression_presentation.pdf` — Slide presentation of the regression results
 
 ## Methodology
 1. **Data Cleaning** — Selected 4 relevant columns, confirmed zero missing values 
