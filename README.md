@@ -6,40 +6,40 @@ Originally conducted as an EDA study in Excel for my Statistics class, this repo
 a full rebuild in Python with extended statistical analysis.
 
 ## Dataset
-Source: Kaggle — Student Social Media & Brain Rot Dataset  
+Source: Kaggle, Student Social Media & Brain Rot Dataset  
 Size: 500,000 rows, 48 columns  
 Link: https://www.kaggle.com/datasets/nitikachandel95/student-social-media-impact-dataset
 
 The dataset was not uploaded to this repository due to file size. 
-Download it from the link above and place it in the project directory 
-before running the notebook.
+Download it from the link above, save it as `global_student_digital_behavior_dataset.csv`, 
+and place it in the project directory before running the notebook.
 
 ## Project Structure
-- `analysis.ipynb` — Main Jupyter notebook with full analysis
-- `EDA_poster.png` — Original Excel-based exploratory data analysis poster
-- `regression_presentation.pdf` — Slide presentation of the regression results
+- `analysis.ipynb`: Main Jupyter notebook with full analysis
+- `EDA_poster.png`: Original Excel-based exploratory data analysis poster
+- `regression_presentation.pdf`: Slide presentation of the regression results
 
 ## Methodology
-1. **Data Cleaning** — Selected 4 relevant columns, confirmed zero missing values 
+1. **Data Cleaning:** Selected 4 relevant columns, confirmed zero missing values 
    across 500,000 rows
-2. **Regression Model** — Built multiple linear regression using scikit-learn, 
+2. **Regression Model:** Built multiple linear regression using scikit-learn, 
    validating original Excel coefficients within 0.003
-3. **Multicollinearity Detection** — Ran VIF analysis, discovering severe 
+3. **Multicollinearity Detection:** Ran VIF analysis, discovering severe 
    multicollinearity between social_media_hours (VIF: 32.38) and 
    short_video_hours (VIF: 27.99)
-4. **Feature Engineering** — Combined correlated variables into screen_time_hours, 
+4. **Feature Engineering:** Combined correlated variables into screen_time_hours, 
    reducing VIF scores to 4.98
-5. **Cross Validation** — Validated final model with 5-fold cross validation 
+5. **Cross Validation:** Validated final model with 5-fold cross validation 
    (Mean R²: 0.3226, Std: 0.0012)
 
 ## Key Findings
 - Every additional hour of screen time is associated with a **0.25 point drop** 
   in productivity score
-- Every additional hour of studying is associated with a **0.089 point increase** 
+- Every additional hour of weekly study time is associated with a **0.089 point increase** 
   in productivity score
 - The model explains **32.2% of variance** in student productivity
 - Screen time and study habits alone account for roughly a third of academic 
-  success — leaving room for other factors like sleep and mental health
+  success, leaving room for other factors like sleep and mental health
 
 ## Tools & Libraries
 - Python, Jupyter Notebook
